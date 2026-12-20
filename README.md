@@ -108,7 +108,7 @@ Explore my public projects by theme. I’ve also included a few private projects
 | [Antikythera](https://github.com/jmrothberg/Antikythera) | [Explore the ancient gear mechanism](https://jmrothberg.github.io/Antikythera/Antikythera.html) or [run the mechanical watch](https://jmrothberg.github.io/Antikythera/Watch.html). |
 | [JMR’s Mapper](https://github.com/jmrothberg/jmrs-mapper) | [Edit a map](https://jmrothberg.github.io/jmrs-mapper/) in the browser. Draw, split and color lines on a phone or desktop. |
 | [454-Simulator](https://github.com/jmrothberg/454-Simulator) | 454-style pyrosequencing simulator with classical, ML, and transformer base callers |
-| [NeuroSim](https://github.com/jmrothberg/3D-neuron-game-of-life-simulator) | Watch a 3D network grow from a few cells. Each neuron inherits genes, grows dendrites and adjusts its own weights. Inspect the attention a neuron gives each letter in Shakespeare or each pair of squares in chess. |
+| [NeuroSim · A neural Game of Life](https://github.com/jmrothberg/3D-neuron-game-of-life-simulator) | Grow a cell-autonomous transformer in 3D to predict the next letter in Shakespeare. Teach neurons to play chess with transformer-style attention over pairs of squares and 100,000 Stockfish games, or to read handwritten MNIST digits. Inspect each neuron’s inherited genes, protein states and dendrite weights. [Watch the film](https://jmrothberg.github.io/3D-neuron-game-of-life-simulator/film/?play) · [Run NeuroSim](https://jmrothberg.github.io/3D-neuron-game-of-life-simulator/neurosim_web.html) |
 | [rothberg-terminal](https://github.com/jmrothberg/rothberg-terminal) ⭐ | Bloomberg Terminal–style market dashboard from free public data sources |
 
 ---
