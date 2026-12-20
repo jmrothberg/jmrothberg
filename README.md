@@ -2,7 +2,7 @@
 
 Inventor and builder across sequencing, medical imaging, protein analysis, embedded systems, and local AI.
 
-[**40 public repositories**](https://github.com/jmrothberg?tab=repositories) · [**JMR Play**](https://jmrothberg.github.io/) · [Catalog source](https://github.com/jmrothberg/jmrothberg)
+[**41 public repositories**](https://github.com/jmrothberg?tab=repositories) · [**JMR Play**](https://jmrothberg.github.io/) · [Catalog source](https://github.com/jmrothberg/jmrothberg)
 
 Explore my public projects by theme. I’ve also included a few private projects marked 🔒.
 
@@ -20,7 +20,10 @@ Explore my public projects by theme. I’ve also included a few private projects
 | [**TRS-80-Simulator**](https://github.com/jmrothberg/TRS-80-Simulator) | TRS-80 BASIC simulator with an LLM helper to write code |
 | **JMR-BASIC-FPGA-COMPUTER** 🔒 | BASIC computer for the Nexys A7 with a simulator, VGA output, keyboard input and games on microSD |
 | [**JMR-JS-CSS-FPGA-COMPUTER**](https://github.com/jmrothberg/JMR-JS-CSS-FPGA-COMPUTER) | Standalone computer whose native language is JavaScript (NLISC): HTML5 Canvas games run directly as the chip's instruction surface — FPGA now, ASIC next |
-| **Macintosh** 🔒 | Original Macintosh 128K recreated in FPGA RTL for the JMR Artix-7 A100T card — playable in the browser, VGA out on the board |
+| [**Macintosh 128K and 512K**](https://github.com/jmrothberg/Macintosh) | Run either model on the JMR Artix-7 A100T FPGA, or [boot the 512K in your browser](https://jmr-macintosh-128k.berry-panda-0208.chatgpt.site/). |
+| [**JMR-LLM-Adventure**](https://github.com/jmrothberg/JMR-LLM-Adventure) | Explore [The Deep Roads in 3D](https://jmrothberg.github.io/JMR-LLM-Adventure/) or [play the classic adventure](https://jmrothberg.github.io/JMR-LLM-Adventure/browser_adventure/classic.html) with voice commands and narration. |
+| [**Antikythera Mechanism**](https://jmrothberg.github.io/Antikythera/Antikythera.html#case) | Turn the ancient astronomical calculator by hand and follow its gears in 3D. |
+| [**Antikythera Watch**](https://jmrothberg.github.io/Antikythera/Watch.html) | Turn the crown on a 42 mm mechanical watch with 41 astronomical gears, or [assemble it step by step](https://jmrothberg.github.io/Antikythera/Watch.html#build-1). |
 | [**Agent_learning**](https://github.com/jmrothberg/Agent_learning) | Local game-building agent: a small LLM (MLX or Ollama) writes and fixes single-file HTML5 games, tested in real Chromium; makes its own sprites, sounds, and video, learns from each session, and supports LoRA fine-tuning |
 | [**rothberg-terminal**](https://github.com/jmrothberg/rothberg-terminal) | Single-file Bloomberg Terminal clone using free public market data |
 | [**JMR Play**](https://github.com/jmrothberg/jmrothberg.github.io) | [Open the browser catalog](https://jmrothberg.github.io/) for games, emulators and science demos. |
@@ -87,7 +90,7 @@ Explore my public projects by theme. I’ve also included a few private projects
 |---|---|
 | JMR-BASIC-FPGA-COMPUTER 🔒 | FPGA BASIC microcomputer with VGA, keyboard input, microSD storage, games and a hardware simulator. |
 | [JMR-JS-CSS-FPGA-COMPUTER](https://github.com/jmrothberg/JMR-JS-CSS-FPGA-COMPUTER) | FPGA/ASIC-bound computer whose native language is JavaScript (NLISC): HTML5 Canvas games run directly as the chip's instruction surface |
-| Macintosh 🔒 | Original Macintosh 128K recreated in FPGA RTL for the JMR Artix-7 A100T card — browser-playable, VGA out on the board |
+| [Macintosh](https://github.com/jmrothberg/Macintosh) | Macintosh 128K and 512K compatible on the A100T FPGA. The 512K version also runs on the Xteink X4 Pro e-ink reader and in a desktop browser. |
 | [ai-circuit-fabricator](https://github.com/jmrothberg/ai-circuit-fabricator) | Draft technical plan: AI-to-printable-circuit platform with cartridge economics |
 | [LaserGuider-Pi](https://github.com/jmrothberg/LaserGuider-Pi) | Raspberry Pi + servos: camera-guided laser alignment with OpenCV |
 | [Impossible_Vines](https://github.com/jmrothberg/Impossible_Vines) | ESP32-S3 hydroponics controller with camera, web UI, and automated watering |
@@ -102,7 +105,7 @@ Explore my public projects by theme. I’ve also included a few private projects
 
 | Repository | Description |
 |---|---|
-| [Antikythera](https://github.com/jmrothberg/Antikythera) | [Explore the ancient gear mechanism](https://jmrothberg.github.io/Antikythera/Antikythera.html) in an interactive reconstruction. |
+| [Antikythera](https://github.com/jmrothberg/Antikythera) | [Explore the ancient gear mechanism](https://jmrothberg.github.io/Antikythera/Antikythera.html) or [run the mechanical watch](https://jmrothberg.github.io/Antikythera/Watch.html). |
 | [JMR’s Mapper](https://github.com/jmrothberg/jmrs-mapper) | [Edit a map](https://jmrothberg.github.io/jmrs-mapper/) in the browser. Draw, split and color lines on a phone or desktop. |
 | [454-Simulator](https://github.com/jmrothberg/454-Simulator) | 454-style pyrosequencing simulator with classical, ML, and transformer base callers |
 | [NeuroSim](https://github.com/jmrothberg/3D-neuron-game-of-life-simulator) | Watch a 3D network grow from a few cells. Each neuron inherits genes, grows dendrites and adjusts its own weights. Inspect the attention a neuron gives each letter in Shakespeare or each pair of squares in chess. |
@@ -123,7 +126,7 @@ Explore my public projects by theme. I’ve also included a few private projects
 
 | Metric | Value |
 |---|---|
-| Public repositories | [40 projects and catalog repositories](https://github.com/jmrothberg?tab=repositories) |
+| Public repositories | [41 projects and catalog repositories](https://github.com/jmrothberg?tab=repositories) |
 | Primary languages | Python, JavaScript, HTML, SystemVerilog |
 | Latest updates | [Browse repositories by last update](https://github.com/jmrothberg?tab=repositories&sort=updated) |
 
