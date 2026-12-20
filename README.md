@@ -12,23 +12,22 @@ Explore my public projects by theme. I’ve also included a few private projects
 
 ## Highlights
 
-| Repository | What it is |
-|---|---|
-| [**NeuroSim · A neural Game of Life**](https://github.com/jmrothberg/3D-neuron-game-of-life-simulator) | Grow a cell-autonomous transformer that predicts the next letter in Shakespeare. Teach neurons to play chess by using transformer-style attention to compare squares and learn from Stockfish. You can also train them to read handwritten digits with MNIST. |
-| **Gene Printer** 🔒 | Gene Printer Pi control software and pump/LCD utilities |
-| **Flight-Planning** 🔒 | Multi-drone autonomous building exploration with LIDAR mapping |
-| [**TRS-80-Simulator**](https://github.com/jmrothberg/TRS-80-Simulator) | TRS-80 BASIC simulator with an LLM helper to write code |
-| **JMR-BASIC-FPGA-COMPUTER** 🔒 | BASIC computer for the Nexys A7 with a simulator, VGA output, keyboard input and games on microSD |
-| [**JMR-JS-CSS-FPGA-COMPUTER**](https://github.com/jmrothberg/JMR-JS-CSS-FPGA-COMPUTER) | Standalone computer whose native language is JavaScript (NLISC): HTML5 Canvas games run directly as the chip's instruction surface — FPGA now, ASIC next |
-| [**Macintosh 128K and 512K**](https://github.com/jmrothberg/Macintosh) | Run either model on the JMR Artix-7 A100T FPGA, or [boot the 512K in your browser](https://jmr-macintosh-128k.berry-panda-0208.chatgpt.site/). |
-| [**JMR-LLM-Adventure**](https://github.com/jmrothberg/JMR-LLM-Adventure) | Explore [The Deep Roads in 3D](https://jmrothberg.github.io/JMR-LLM-Adventure/) or [play the classic adventure](https://jmrothberg.github.io/JMR-LLM-Adventure/browser_adventure/classic.html) with voice commands and narration. |
-| [**Antikythera Mechanism**](https://jmrothberg.github.io/Antikythera/Antikythera.html#case) | Turn the ancient astronomical calculator by hand and follow its gears in 3D. |
-| [**Antikythera Watch**](https://jmrothberg.github.io/Antikythera/Watch.html) | Turn the crown on a 42 mm mechanical watch with 41 astronomical gears, or [assemble it step by step](https://jmrothberg.github.io/Antikythera/Watch.html#build-1). |
-| [**Agent_learning**](https://github.com/jmrothberg/Agent_learning) | Local game-building agent: a small LLM (MLX or Ollama) writes and fixes single-file HTML5 games, tested in real Chromium; makes its own sprites, sounds, and video, learns from each session, and supports LoRA fine-tuning |
-| [**rothberg-terminal**](https://github.com/jmrothberg/rothberg-terminal) | Single-file Bloomberg Terminal clone using free public market data |
-| [**JMR Play**](https://github.com/jmrothberg/jmrothberg.github.io) | [Open the browser catalog](https://jmrothberg.github.io/) for games, emulators and science demos. |
-
-[Compare WebGPU image models](https://jmrothberg.github.io/Collosol-Cave-with-local-LLM/llm_adventure/diffusers-webgpu-compare-test.html) · See SD-Turbo, Janus-Pro-1B and SD 1.5 side by side.
+| Project | Run in your browser | GitHub | What it does |
+|---|---|---|---|
+| **NeuroSim** | [Open demos](https://jmrothberg.github.io/3D-neuron-game-of-life-simulator/neurosim_web.html) · [Run chess](https://jmrothberg.github.io/3D-neuron-game-of-life-simulator/) | [Source](https://github.com/jmrothberg/3D-neuron-game-of-life-simulator) | Grow a cell-autonomous transformer that predicts the next letter in Shakespeare. Teach neurons to play chess by using transformer-style attention to compare squares and learn from Stockfish. You can also train them to read handwritten digits with MNIST. |
+| **Gene Printer** | Raspberry Pi | 🔒 Private | Gene Printer Pi control software and pump/LCD utilities |
+| **Flight Planning** | Local software | 🔒 Private | Multi-drone autonomous building exploration with LIDAR mapping |
+| **TRS-80 Simulator** | [Run BASIC](https://jmrothberg.github.io/TRS-80-Simulator/) | [Source](https://github.com/jmrothberg/TRS-80-Simulator) | TRS-80 BASIC simulator with an LLM helper to write code |
+| **JMR BASIC Computer** | FPGA or local simulator | 🔒 Private | BASIC computer for the Nexys A7 with a simulator, VGA output, keyboard input and games on microSD |
+| **JMR JavaScript Computer** | [Play games](https://jmrothberg.github.io/JMR-JS-CSS-FPGA-COMPUTER/web/native.html) | [Source](https://github.com/jmrothberg/JMR-JS-CSS-FPGA-COMPUTER) | Run JavaScript games from the FPGA computer directly in your browser. |
+| **Macintosh 128K and 512K** | [Boot 512K](https://jmr-macintosh-128k.berry-panda-0208.chatgpt.site/) | [Source](https://github.com/jmrothberg/Macintosh) | The Artix-7 A100T supports both Macintosh models. The browser runs the 512K version. |
+| **JMR-LLM-Adventure** | [Play 3D](https://jmrothberg.github.io/JMR-LLM-Adventure/) · [Play Classic](https://jmrothberg.github.io/JMR-LLM-Adventure/browser_adventure/classic.html) | [Source](https://github.com/jmrothberg/JMR-LLM-Adventure) | Explore The Deep Roads in 3D or play the classic text adventure with narration. |
+| **Antikythera Mechanism** | [Explore](https://jmrothberg.github.io/Antikythera/Antikythera.html#case) | [Source](https://github.com/jmrothberg/Antikythera) | Turn the ancient astronomical calculator by hand and follow its gears in 3D. |
+| **Antikythera Watch** | [Run watch](https://jmrothberg.github.io/Antikythera/Watch.html) · [Assemble](https://jmrothberg.github.io/Antikythera/Watch.html#build-1) | [Source](https://github.com/jmrothberg/Antikythera) | Turn the crown of a 42 mm mechanical watch and follow its 41 astronomical gears. |
+| **Agent_learning** | [Play sample games](https://jmrothberg.github.io/Agent_learning/goodgame/) | [Source](https://github.com/jmrothberg/Agent_learning) | A local AI agent writes and tests browser games. Play its creations online. |
+| **Rothberg Terminal** | [Open terminal](https://jmrothberg.github.io/rothberg-terminal/) | [Source](https://github.com/jmrothberg/rothberg-terminal) | Single-file Bloomberg Terminal clone using free public market data |
+| **JMR Play** | [Browse demos](https://jmrothberg.github.io/) | [Source](https://github.com/jmrothberg/jmrothberg.github.io) | Launch games, emulators and interactive science projects. |
+| **WebGPU image comparison** | [Compare models](https://jmrothberg.github.io/Collosol-Cave-with-local-LLM/llm_adventure/diffusers-webgpu-compare-test.html) | [Source](https://github.com/jmrothberg/Collosol-Cave-with-local-LLM) | Compare image generation models on a browser with WebGPU support. |
 
 ---
 
