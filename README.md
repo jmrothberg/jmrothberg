@@ -2,7 +2,7 @@
 
 Inventor and builder across sequencing, medical imaging, protein analysis, embedded systems, and local AI.
 
-[**41 public repositories**](https://github.com/jmrothberg?tab=repositories) · [**JMR Play**](https://jmrothberg.github.io/) · [Catalog source](https://github.com/jmrothberg/jmrothberg)
+[**41 public repositories**](https://github.com/jmrothberg?tab=repositories) · [**JMR Play**](https://jmrothberg.github.io/) · [**Play JMR's DOOM**](https://jmrothberg.github.io/Doom_HTML/) · [Catalog source](https://github.com/jmrothberg/jmrothberg)
 
 Explore my public projects by theme. I’ve also included a few private projects marked 🔒.
 
@@ -15,6 +15,7 @@ Explore my public projects by theme. I’ve also included a few private projects
 | Project | Run in your browser | GitHub | What it does |
 |---|---|---|---|
 | **NeuroSim** | [Open demos](https://jmrothberg.github.io/3D-neuron-game-of-life-simulator/neurosim_web.html) · [Run chess](https://jmrothberg.github.io/3D-neuron-game-of-life-simulator/) | [Source](https://github.com/jmrothberg/3D-neuron-game-of-life-simulator) | Grow a cell-autonomous transformer that predicts the next letter in Shakespeare. Teach neurons to play chess by using transformer-style attention to compare squares and learn from Stockfish. You can also train them to read handwritten digits with MNIST. |
+| **JMR's DOOM** | [Play now](https://jmrothberg.github.io/Doom_HTML/) | [Source](https://github.com/jmrothberg/Doom_HTML) | Survive five waves of monsters and drones solo or share one link with up to five friends. |
 | **Gene Printer** | Raspberry Pi | 🔒 Private | Gene Printer Pi control software and pump/LCD utilities |
 | **Flight Planning** | Local software | 🔒 Private | Multi-drone autonomous building exploration with LIDAR mapping |
 | **TRS-80 Simulator** | [Run BASIC](https://jmrothberg.github.io/TRS-80-Simulator/) | [Source](https://github.com/jmrothberg/TRS-80-Simulator) | TRS-80 BASIC simulator with an LLM helper to write code |
@@ -74,7 +75,7 @@ Explore my public projects by theme. I’ve also included a few private projects
 | [Games](https://github.com/jmrothberg/Games) | Collection of HTML5 and Python games — Asteroids, Pac-Man, Iron Dome, Space Invaders, Tank Battle |
 | [Gauntlet](https://github.com/jmrothberg/Gauntlet) | Faithful Gauntlet: The Third Encounter — Python/Pygame desktop + HTML5 Canvas web |
 | [DOOM_Python](https://github.com/jmrothberg/DOOM_Python) | DOOM-style 3D raycasting FPS with networked multiplayer |
-| [Doom_HTML](https://github.com/jmrothberg/Doom_HTML) | Multiplayer DOOM with Python server and JavaScript clients |
+| [Doom_HTML](https://github.com/jmrothberg/Doom_HTML) | [Play JMR's DOOM](https://jmrothberg.github.io/Doom_HTML/) in your browser with 1–6 players. No install required. |
 | [Multiplayer_asteroids](https://github.com/jmrothberg/Multiplayer_asteroids) | Real-time multiplayer Asteroids over WebSockets |
 | [3D_Network_Tank](https://github.com/jmrothberg/3D_Network_Tank) | 3D tank battle with networked multiplayer (Pygame) |
 | [Chess_with_GPThelp_to_write](https://github.com/jmrothberg/Chess_with_GPThelp_to_write) | Chess with AI opponent, 3D visualization, and custom models |
