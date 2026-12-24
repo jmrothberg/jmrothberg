@@ -2,7 +2,7 @@
 
 Inventor and builder across sequencing, medical imaging, protein analysis, embedded systems, and local AI.
 
-[**41 public repositories**](https://github.com/jmrothberg?tab=repositories) · [**JMR Play**](https://jmrothberg.github.io/) · [**Play JMR's DOOM**](https://jmrothberg.github.io/Doom_HTML/) · [Catalog source](https://github.com/jmrothberg/jmrothberg)
+[**41 public repositories**](https://github.com/jmrothberg?tab=repositories) · [**JMR Play**](https://jmrothberg.github.io/) · [**Play JMR's colossal cave**](https://jmrothberg.github.io/Agent_learning/regular/jmrs-colossal-cave/) · [**Play JMR's DOOM**](https://jmrothberg.github.io/Doom_HTML/) · [Catalog source](https://github.com/jmrothberg/jmrothberg)
 
 Explore my public projects by theme. I’ve also included a few private projects marked 🔒.
 
@@ -15,6 +15,7 @@ Explore my public projects by theme. I’ve also included a few private projects
 | Project | Run in your browser | GitHub | What it does |
 |---|---|---|---|
 | **NeuroSim** | [Open demos](https://jmrothberg.github.io/3D-neuron-game-of-life-simulator/neurosim_web.html) · [Run chess](https://jmrothberg.github.io/3D-neuron-game-of-life-simulator/) | [Source](https://github.com/jmrothberg/3D-neuron-game-of-life-simulator) | Grow a cell-autonomous transformer that predicts the next letter in Shakespeare. Teach neurons to play chess by using transformer-style attention to compare squares and learn from Stockfish. You can also train them to read handwritten digits with MNIST. |
+| **JMR's colossal cave** | [Play now](https://jmrothberg.github.io/Agent_learning/regular/jmrs-colossal-cave/) · [Share on X](https://twitter.com/intent/tweet?text=Play%20JMR%E2%80%99s%20colossal%20cave.%20Explore%20the%20original%20Colossal%20Cave%20Adventure%20in%203D%20and%20talk%20to%20characters%20who%20remember%20you.&url=https%3A%2F%2Fjmrothberg.github.io%2FAgent_learning%2Fregular%2Fjmrs-colossal-cave%2F) | [Source](https://github.com/jmrothberg/Agent_learning/tree/main/games/regular/JMR%27s%20colossal%20cave) | Play the original 430-point Colossal Cave Adventure in first-person 3D. A local browser language model helps interpret your commands and gives a voice to characters who remember you. |
 | **JMR's DOOM** | [Play now](https://jmrothberg.github.io/Doom_HTML/) | [Source](https://github.com/jmrothberg/Doom_HTML) | Survive five waves of monsters and drones solo or share one link with up to five friends. |
 | **Gene Printer** | Raspberry Pi | 🔒 Private | Gene Printer Pi control software and pump/LCD utilities |
 | **Flight Planning** | Local software | 🔒 Private | Multi-drone autonomous building exploration with LIDAR mapping |
@@ -69,6 +70,7 @@ Explore my public projects by theme. I’ve also included a few private projects
 
 | Repository | Description |
 |---|---|
+| [JMR's colossal cave](https://github.com/jmrothberg/Agent_learning/tree/main/games/regular/JMR%27s%20colossal%20cave) | [Enter the cave](https://jmrothberg.github.io/Agent_learning/regular/jmrs-colossal-cave/) and solve the original puzzles. Open Adventure 1.12 runs the game. An optional on-device model handles conversation and characters remember past encounters. |
 | [JMR-LLM-Adventure](https://github.com/jmrothberg/JMR-LLM-Adventure) | [The Deep Roads](https://jmrothberg.github.io/JMR-LLM-Adventure/) and a classic browser adventure with voice commands and narration. |
 | [JMR-ULTIMA-VII-BROWSER](https://github.com/jmrothberg/JMR-ULTIMA-VII-BROWSER) | [Run Ultima VII in the browser](https://jmrothberg.github.io/JMR-ULTIMA-VII-BROWSER/dist/). |
 | [Collosol-Cave-with-local-LLM](https://github.com/jmrothberg/Collosol-Cave-with-local-LLM) | Two text adventures compare a game run by code with one narrated by a local language model. |
